@@ -7,7 +7,7 @@ I work on full-stack web applications and practical machine-learning projects. M
 
 ### ⭐ Featured: MediMate
 
-A web app that helps patients and families manage prescriptions, doses, refills and care together. It is my biggest project so far, built by a team of three.
+A web app that helps patients and families manage prescriptions, doses, refills and care together. It is my biggest project so far.
 
 I built the medicine cabinet, the official label information, the ingredient check and Ask, the AI question page.
 
@@ -24,7 +24,7 @@ I built the medicine cabinet, the official label information, the ingredient che
 
 | Project | Focus | Code |
 |---|---|---|
-| **MediMate** | Medication and family care app; React, Node.js, MongoDB; team of 3 | [Code](https://github.com/faraaz1027-cloud/MediMate) · [Live app](https://medimate-group5.onrender.com) |
+| **MediMate** | Medication and family care app; React, Node.js, MongoDB | [Code](https://github.com/faraaz1027-cloud/MediMate) · [Live app](https://medimate-group5.onrender.com) |
 | **PLAN-Z** | MERN event platform; 3 roles, JWT auth, Render + Atlas | [Code](https://github.com/faraaz1027-cloud/PLAN-Z) · [Live demo](https://planz-portfolio-web.onrender.com/) |
 | **Hotel Booking Cancellation Prediction** | 119,390 bookings; 76.1% accuracy, ROC-AUC 0.876, F1 0.751 | [Code](https://github.com/faraaz1027-cloud/cse437-hotel-cancellation-15) · [Live demo](https://cse437-hotel-cancellation-15-tbps3rptce7gx2xnyemwqt.streamlit.app/) |
 | **Bangla Speech Emotion Recognition** | 58 acoustic features; SVM 76.5% internal / 33.6% external accuracy (research only; demo explores features) | [Code](https://github.com/faraaz1027-cloud/Speech-Emotion-Recognition) · [Live demo](https://speech-emotion-recognition-fkappby7ugbjxfb9tcqvbyn.streamlit.app/) |
